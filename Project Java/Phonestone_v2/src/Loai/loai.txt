@@ -1,0 +1,5 @@
+L001,iPhone,Dien thoai cao cap;,
+L002,Samsung,Dien thoai android,
+L003,Xiaomi,Dien thoai gia re,
+L004,Oppo,Dien thoai tam trung,
+L005,Nokia,Dien thoai ben bi,

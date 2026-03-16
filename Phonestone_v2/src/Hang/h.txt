@@ -1,0 +1,10 @@
+H001,Apple,California USA,1976
+H002,Samsung,Suwon Han Quoc,1938
+H003,Xiaomi,Beijing Trung Quoc,2010
+H004,Oppo,Dongguan Trung Quoc,2004
+H005,Nokia,Espoo Phan Lan,1865
+H006,Google,Mountain View USA,1998
+H007,OnePlus,Shenzhen Trung Quoc,2013
+H008,Sony,Tokyo Nhat Ban,1946
+H009,Asus,Taipei Dai Loan,1989
+H010,Fairphone,Amsterdam Ha Lan,2013

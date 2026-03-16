@@ -1,0 +1,10 @@
+DT,DT001,iPhone 11,0,8700000,VND,Cam ung,0.4,Kinh,Nhom,Apple,A13 Bionic,Oled,6.1 inch,128GB,4GB
+DT,DT002,Nokia 3310,10,1200000,VND,Phim so,0.25,Nhua,Nhua,Nokia,Series 30+,LCD,2.4 inch,16MB,0.016GB
+DT,DT003,Oppo Reno8,5,11900000,VND,Cam ung,0.35,Kinh,Hop kim,Oppo,MediaTek Helio,Oled,6.4 inch,128GB,8GB
+DT,DT004,Xiaomi Mi 11,6,15000000,VND,Cam ung,0.38,Kinh,Nhom,Xiaomi,Snapdragon 870,Amoled,6.7 inch,256GB,12GB
+DT,DT005,Nokia 105,3,450000,VND,Phim so,0.22,Nhua,Nhua,Nokia,Series 30,LCD,1.8 inch,4MB,0.004GB
+DG,DT006,Samsung Z Flip,3,9200000,VND,Gap thang,12000,Kinh,Hop kim,Samsung,Snapdragon 669,Oled,6.7 inch
+DG,DT007,Huawei Mate X,2,6400000,VND,Gap ngang,15000,Kinh,Hop kim,Huawei,Kirin 9000,Oled,8 inch
+DG,DT008,Motorola Razr,3,22000000,VND,Gap doc,14000,Kinh,Hop kim,Motorola,Snapdragon 888,Oled,6.2 inch
+DG,DT009,Galaxy Z Fold 3,4,2600000,VND,Gap ngang,20000,Kinh,Hop kim,Samsung,Snapdragon 888,Oled,7.6 inch
+DG,DT010,LG Wing,2,14500000,VND,Gap xoay,9000,Kinh,Hop kim,LG,Snapdragon 765G,Oled,6.8 inch

@@ -1,0 +1,20 @@
+KH001,Nguyen,An,123 Le Loi - Q1 - HCMC,0901234567
+KH002,Tran,Binh,45 Tran Hung Dao - Q5 - HCMC,0912345678
+KH003,Le,Cuc,78 Nguyen Trai - Q3 - HCMC,0923456789
+KH004,Pham,Dung,56 Cach Mang Thang 8 - Q10,0934567890
+KH005,Ho,Em,99 Vo Thi Sau - Q1 - HCMC,0945678901
+KH006,Vu,Phuong,12 Nguyen Dinh Chieu - Q1,0956789012
+KH007,Dang,Giang,34 Le Van Sy - Q3 - HCMC,0967890123
+KH008,Ly,Hoa,67 Hai Ba Trung - Q1 - HCMC,0978901234
+KH009,Bui,Khang,89 Pasteur - Q3 - HCMC,0989012345
+KH010,Do,Lan,11 Dien Bien Phu - Q1 - HCMC,0901122334
+KH011,Truong,Minh,23 Nguyen Thi Minh Khai - Q1,0912233445
+KH012,Mai,Nam,45 Ham Nghi - Q1 - HCMC,0923344556
+KH013,Vo,Oanh,67 Ly Tu Trong - Q1 - HCMC,0934455667
+KH014,Huynh,Phu,89 Ton Duc Thang - Q1 - HCMC,0945566778
+KH015,Ngo,Quynh,12 Pham Ngoc Thach - Q3,0956677889
+KH016,Duong,Son,34 Le Thi Hong Gam - Q1,0967788990
+KH017,Nguyen,Thu,56 Nguyen Hue - Q1 - HCMC,0978899001
+KH018,Tran,Uyen,78 Dong Khoi - Q1 - HCMC,0989900112
+KH019,Le,Vy,90 Le Thanh Ton - Q1 - HCMC,0900011223
+KH020,Pham,Xuan,11 Nguyen Thi Thap - Q7,0911122334

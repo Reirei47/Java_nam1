@@ -1,0 +1,2 @@
+DT,DT001,Iphone 11,4,12000000,vnd,Cong,0.4,nhua,thep,Apple,Dimencity,Oled,16 inch,120GB,8GB
+DG,DT002,SamSung,3,10000000,vnd,Gap thang,12000,SamSung,SnapDragon 669,Oled,32 inch,256GB,12GB

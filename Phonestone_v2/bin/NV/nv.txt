@@ -1,0 +1,10 @@
+NV001,Pham Quoc,Tan,17-03-2006,5000000.0,Nhan vien ban hang
+NV002,Truong Vo,Ky,23-10-2006,8000000.0,Nhan vien tu van
+NV003,Duc Hien,Long,17-06-1999,1000000.0,Nhan vien ky thuat
+NV004,Nguyen Van,An,12-05-2000,4500000.0,Nhan vien ban hang
+NV005,Le Thi,Huong,03-08-2001,5000000.0,Thu ngan
+NV006,Tran Minh,Khoa,25-12-1998,6000000.0,Quan ly cua hang
+NV007,Pham Thi,Lan,14-02-2002,4000000.0,Nhan vien tu van
+NV008,Hoang Van,Phuc,09-09-1997,5500000.0,Nhan vien ky thuat
+NV009,Do Thi,My,21-11-2003,4200000.0,Nhan vien cham soc khach hang
+NV010,Nguyen,Son,30-07-1995,7000000.0,Truong ca

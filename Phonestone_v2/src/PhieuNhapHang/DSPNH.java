@@ -1,0 +1,277 @@
+package PhieuNhapHang;
+
+import input.Keyboard;
+import java.io.*;
+import java.util.*;
+
+public class DSPNH {
+    private PNH[] ds = new PNH[0];
+    private int n = 0;
+
+    public DSPNH() {
+        ds = new PNH[0];
+        n = 0;
+    }
+
+    public DSPNH(int n, PNH[] ds) {
+        this.ds = Arrays.copyOf(ds, ds.length);
+        this.n = n;
+    }
+
+    public PNH[] getDs() {
+        return ds;
+    }
+
+    public void setDs(PNH[] ds) {
+        this.ds = ds;
+    }
+
+    public int getN() {
+        return n;
+    }
+
+    public void setN(int n) {
+        this.n = n;
+    }
+
+    public DSPNH(DSPNH ds1) {
+        ds = ds1.ds;
+    }
+
+    public void xuatDSPNH() {
+        System.out.println("Danh sach phieu nhap hang");
+        System.out.println(
+                "---------------------------------------------------------------------------------------------------------");
+        System.out.printf("%-20s %-20s %-20s %-20s %-25s\n",
+                "Ma phieu nhap hang", "Ma nhan vien", "Ma nha cung cap", "Ngay", "Tong tien");
+        System.out.println(
+                "---------------------------------------------------------------------------------------------------------");
+
+        for (PNH pnh : ds) {
+            if (pnh != null)
+                pnh.xuat();
+        }
+        System.out.println(
+                "--------------------------------------------------------------------------------------------------------");
+    }
+
+    public void themPNH() {
+        n = ds.length;
+        ds = Arrays.copyOf(ds, ++n);
+        ds[n - 1] = new PNH();
+        ds[n - 1].nhap();
+        System.out.println("Da them thanh cong");
+    }
+
+    public void themPNH(PNH pnh1) {
+        n = ds.length;
+        ds = Arrays.copyOf(ds, n + 1);
+        ds[n] = pnh1;
+        n++;
+    }
+
+    public void suaPNH(String ma) {
+        int index = timKiemPNH(ma);
+        if (index == -1) {
+            System.out.println("Khong tim thay ma phieu nhap hang");
+        } else {
+            System.out.println("Nhap so tuong ung voi tung chuc nang");
+            System.out.println("1. Thay doi ma nhan vien");
+            System.out.println("2. Thay doi ma nha cung cap");
+            System.out.println("3. Thay doi ngay");
+            int input = Keyboard.nextIntSafe();
+            switch (input) {
+                case 1:
+                    System.out.println("Nhap ma nhan vien");
+                    String maNV = Keyboard.scanner.nextLine();
+                    ds[index].setMaNV(maNV);
+                    System.out.println("Da cap nhat");
+                    break;
+                case 2:
+                    System.out.println("Nhap ma nha cung cap");
+                    String manhacc = Keyboard.scanner.nextLine();
+                    ds[index].setMaNCC(manhacc);
+                    System.out.println("Da cap nhat");
+                    break;
+                case 3:
+                    System.out.println("Nhap ngay");
+                    String ngay = Keyboard.scanner.nextLine();
+                    ds[index].setNgay(ngay);
+                    System.out.println("Da cap nhat");
+                    break;
+                default:
+                    System.out.println("Khong hop le");
+                    break;
+            }
+        }
+    }
+
+    public void xoaPNH(String maPNH) {
+        boolean found = false;
+        for (int i = 0; i < n; i++) {
+            if (ds[i].getMaPNH().equals(maPNH)) {
+                found = true;
+                for (int j = i; j < n - 1; j++) {
+                    ds[j] = ds[j + 1];
+                }
+            }
+            if (found == true) {
+                ds = Arrays.copyOf(ds, --n);
+                System.out.println("Da xoa phieu nhap hang co ma: " + maPNH);
+            }
+        }
+        System.out.println("Khong tim thay ma phieu nhap hang");
+    }
+
+    public int timKiemPNH(String macantim) {
+        for (int i = 0; i < n; i++) {
+            if (macantim.equals(ds[i].getMaPNH()))
+                return i;
+        }
+        return -1;
+    }
+    public PNH timKiemMaPNH(String ma) {
+        PNH ds1 = new PNH();
+        for (int i = 0; i < n; i++) {
+            if (ds[i].getMaPNH().equals(ma)) {
+                ds1 = ds[i];
+                return ds1;
+            }
+        }
+        return null;
+
+    }
+    public DSPNH timKiemMaNV(String ma) {
+        DSPNH ds1 = new DSPNH();
+        for (int i = 0; i < n; i++) {
+            if (ds[i].getMaNV().equals(ma)) {
+                ds1.themPNH(ds[i]);
+            }
+        }
+        return ds1.getN() > 0 ? ds1 : null;
+    }
+
+
+    public DSPNH timKiemMaNCC(String maNCC) {
+        DSPNH ds1 = new DSPNH();
+        for (int i = 0; i < n; i++) {
+            if (ds[i].getMaNCC().equals(maNCC)) {
+                ds1.themPNH(ds[i]);
+            }
+        }
+        return ds1.getN() > 0 ? ds1 : null;
+    }
+    public void thongKeT(){
+        n = ds.length;
+        int x = 0, y = 0;
+        for(int i = 0;i<n;i++){
+            if(ds[i].getTongtien() > 10000000)
+                x++;
+            if(ds[i].getTongtien() <= 10000000)
+                y++;
+        }
+        System.out.printf("%-20s %-20s %-20s\n","Phieu nhap hang","Hon 10 trieu","Duoi 10 trieu");
+        System.out.printf("%-20s %-20s %-20s\n","",x,y);
+        }
+    public void thongKer(){
+        n = ds.length;
+        double max = 0;
+        double min = 0;
+        for(int i = 0 ;i<n;i++){
+            if(max < ds[i].getTongtien() )
+                max = ds[i].getTongtien();
+            if(min > ds[i].getTongtien())
+                min = ds[i].getTongtien();
+        }
+        System.out.printf("%-15s %-20s %-20s","Tong tien","Max","Min");
+        System.out.printf("%-15s %-20.0f %-20.0f","",max,min);;
+    }
+
+
+    // file
+    public void ghiFile(String filename) {
+        try {
+            PrintWriter pw = new PrintWriter(new FileWriter(filename));
+            for (int i = 0; i < n; i++) {
+                pw.println(ds[i].toString());
+            }
+            pw.close();
+        } catch (IOException e) {
+            System.out.println("Loi ghi file" + e.getMessage());
+        }
+    }
+
+    public void ghiFile(String filename, PNH x) {
+        try {
+            PrintWriter pw = new PrintWriter(new FileWriter(filename, true));
+            pw.println(x.toString());
+            pw.close();
+            System.out.println("Da ghi file thanh cong");
+        } catch (IOException e) {
+            System.out.println("Loi ghi file" + e.getMessage());
+        }
+    }
+
+    public void docFile(String filename) {
+        try {
+            Scanner sc = new Scanner(new File(filename));
+            n = 0;
+            ds = new PNH[0];
+            while (sc.hasNextLine()) {
+                String line = sc.nextLine();
+                String[] parts = line.split(",");
+                double tong = Double.parseDouble(parts[4]);
+                themPNH(new PNH(parts[0], parts[1], parts[2], parts[3], tong));
+            }
+            sc.close();
+        } catch (FileNotFoundException e) {
+            System.out.println("khong tim thay file: " + filename);
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    //tinh tong theo nam
+    public double tinhTongtheonam(){
+        String nam;
+        double tong = 0;
+        nam = Keyboard.scanner.nextLine();
+        for(int i = 0;i<n;i++){
+            String data = ds[i].getNgay();
+            String[] list = data.split("-");
+            String dl = list[2];
+            if(nam.equals(dl)){
+                tong +=ds[i].getTongtien();
+            }
+        }
+        return tong;
+    }
+    
+
+
+}

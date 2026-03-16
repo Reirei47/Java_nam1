@@ -1,0 +1,3 @@
+NV001,Pham Quoc,Tan,17-03-2006,200000.0,Dau bep
+NV002,Truong Vo,Ky,23-10-2006,199999.0,Youtuber
+NV003,Duc Hien,Long,17-06-1999,1000000.0,Tap vu

@@ -1,0 +1,3 @@
+NCC001,Cong ty Apple,Ha noi,0938215118
+NCC002,Cong ty Lapsape,TPHCM,088928374
+NCC003,Quan bun anh Hai,TPHCM,095505445
